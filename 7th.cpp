@@ -9,13 +9,13 @@ int main() {
     cin >> N;
 
     if (N % 3 == 0 && N % 5 == 0) {
-        cout << "The number is divisible by both 3 and 5." << endl;
+        cout << "Divisible by both 3 and 5." << endl;
     } else if (N % 3 == 0) {
-        cout << "The number is divisible by 3 only." << endl;
+        cout << "Divisible only by 3." << endl;
     } else if (N % 5 == 0) {
-        cout << "The number is divisible by 5 only." << endl;
+        cout << "Divisible only by 5." << endl;
     } else {
-        cout << "The number is not divisible by either 3 or 5." << endl;
+        cout << "Not divisible by either 3 or 5." << endl;
     }
 
     return 0;
