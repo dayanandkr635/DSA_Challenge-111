@@ -1,16 +1,13 @@
-#include <iostream>
-using namespace std;
+
+# include <iostream>
+using namespace std;    
 int main(){
-    double p,d,pr;
-    cin>>p>>d>>pr;
-    // discount price
-    d=p*d/100;
-    p=p-d;
-    // tax price
-    pr=p*pr/100;
-    // then final price
-    pr=p+pr;
-    cout<<"Discounted Price: "<<p<<endl;
-    cout<<"Final Price: "<<pr;
+    float OP,DP,STP;
+    cin>>OP>>DP>>STP;
+    float DS=OP*(DP/100);
+    float DP1=OP-DS;
+    float ST=DP1*(STP/100);
+    cout<<DS;  
+
 
 }
