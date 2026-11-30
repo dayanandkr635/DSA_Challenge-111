@@ -1,13 +1,19 @@
+#include <iostream>
+#include <iomanip>
+using namespace std;
 
-# include <iostream>
-using namespace std;    
-int main(){
-    double OP,DP,STP;
-    cin>>OP>>DP>>STP;
-    double DS=OP*(DP/100);
-    double DP1=OP-DS;
-    double ST=DP1*(STP/100);
-    cout<<DS;  
+int main() {
+    double originalPrice, discountPercent, taxPercent;
+    if (cin >> originalPrice >> discountPercent >> taxPercent) {
+        double discountAmount = originalPrice * (discountPercent / 100.0);
+        double discountedPrice = originalPrice - discountAmount;
 
+        double taxAmount = discountedPrice * (taxPercent / 100.0);
+        double finalPrice = discountedPrice + taxAmount;
 
+        cout << fixed << setprecision(2);
+        cout << "Discounted Price: " << discountedPrice << "\n";
+        cout << "Final Price: " << finalPrice << "\n";
+    }
+    return 0;
 }
