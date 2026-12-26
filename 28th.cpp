@@ -3,20 +3,29 @@
 #include <string>
 using namespace std;
 
+// Define a custom type
 struct Student {
     string name;
     int age;
-    double marks;
+    int rollNo;
 };
 
 int main() {
-    Student student;
+    Student s;
 
-    cin >> student.name >> student.age >> student.marks;
+    cout << "Enter student name: ";
+    getline(cin, s.name);
 
-    cout << "Name: " << student.name << endl;
-    cout << "Age: " << student.age << endl;
-    cout << "Marks: " << student.marks << endl;
+    cout << "Enter age: ";
+    cin >> s.age;
+
+    cout << "Enter roll number: ";
+    cin >> s.rollNo;
+
+    cout << "\nStudent Details\n";
+    cout << "Name: " << s.name << endl;
+    cout << "Age: " << s.age << endl;
+    cout << "Roll Number: " << s.rollNo << endl;
 
     return 0;
 }
