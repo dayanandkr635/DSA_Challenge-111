@@ -1,31 +1,30 @@
 
 #include <iostream>
-#include <vector>
+#include <string>
 using namespace std;
 
+struct Student {
+    string name;
+    int age;
+    int rollNo;
+};
+
 int main() {
-    int rows, cols;
-    cin >> rows >> cols;
+    Student s;
 
-    if (rows <= 0 || cols <= 0) {
-        cout << "Invalid dimensions";
-        return 0;
-    }
+    cout << "Enter student name: ";
+    getline(cin, s.name);
 
-    vector<vector<int>> grid(rows, vector<int>(cols));
+    cout << "Enter age: ";
+    cin >> s.age;
 
-    for (int i = 0; i < rows; i++) {
-        for (int j = 0; j < cols; j++) {
-            cin >> grid[i][j];
-        }
-    }
-
-    for (int i = 0; i < rows; i++) {
-        for (int j = 0; j < cols; j++) {
-            cout << grid[i][j] << " ";
-        }
-        cout << endl;
-    }
+    cout << "Enter roll number: ";
+    cin >> s.rollNo;
+    
+    cout << "\nStudent Details\n";
+    cout << "Name: " << s.name << endl;
+    cout << "Age: " << s.age << endl;
+    cout << "Roll Number: " << s.rollNo << endl;
 
     return 0;
 }
